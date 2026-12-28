@@ -29,6 +29,7 @@ function Confidentialite() {
       <p>
         ALAUDIDA, SAS — 15 Rue des Halles, 75001 Paris — SIREN 888 799 194.
         <br />Contact&nbsp;: <a href="mailto:hello@alaudida.fr">hello@alaudida.fr</a>
+        <br />Données personnelles&nbsp;: <a href="mailto:dpo@alaudida.fr">dpo@alaudida.fr</a>
       </p>
 
       <h2>Données collectées</h2>
@@ -104,7 +105,7 @@ function Confidentialite() {
         limitation, d'opposition et à la portabilité de vos données, ainsi que
         du droit de définir des directives relatives à leur sort après votre
         décès. Vous pouvez exercer ces droits à tout moment à l'adresse{" "}
-        <a href="mailto:hello@alaudida.fr">hello@alaudida.fr</a>.
+        <a href="mailto:dpo@alaudida.fr">dpo@alaudida.fr</a>.
       </p>
       <p>
         Si vous estimez, après nous avoir contactés, que vos droits ne sont pas
