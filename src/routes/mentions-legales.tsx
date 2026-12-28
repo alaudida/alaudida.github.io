@@ -17,7 +17,7 @@ export const Route = createFileRoute("/mentions-legales")({
 
 function MentionsLegales() {
   return (
-    <LegalLayout title="Mentions légales" updated="27 juillet 2026">
+    <LegalLayout title="Mentions légales" updated="28 décembre 2026">
       <h2>Éditeur du site</h2>
       <p>
         Le site <strong>alaudida.fr</strong> est édité par&nbsp;:
@@ -37,9 +37,9 @@ function MentionsLegales() {
 
       <h2>Hébergeur</h2>
       <p>
-        Le site est hébergé sur l'infrastructure edge de <strong>Cloudflare, Inc.</strong>
-        <br />101 Townsend Street, San Francisco, CA 94107, États-Unis
-        <br /><a href="https://www.cloudflare.com" target="_blank" rel="noopener noreferrer">cloudflare.com</a>
+        Le site est hébergé par <strong>GitHub, Inc.</strong> (service GitHub Pages)
+        <br />88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis
+        <br /><a href="https://github.com" target="_blank" rel="noopener noreferrer">github.com</a>
       </p>
 
       <h2>Propriété intellectuelle</h2>
